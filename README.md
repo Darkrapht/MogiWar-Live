@@ -1,6 +1,6 @@
-# MogiWar Live
+# MKScore
 
-MogiWar Live automatically counts the points in your Mario Kart World matches (War, Lounge and FFA) and shows the score live on your OBS stream.
+MKScore automatically counts the points in your Mario Kart World matches (War, Lounge and FFA) and shows the score live on your OBS stream.
 
 After each race, the app reads the results on screen and updates the score. No more counting: you play, it does the rest.
 
@@ -8,11 +8,13 @@ You can then look back at all your matches in your stats, and share the final sc
 
 Free, in English and French. You need Windows, OBS, and Chrome or Edge.
 
+MKScore was called MogiWar Live until version 1.0.3.
+
 ## Download
 
-1. Download the `MogiWar_Live` zip from the [latest release](https://github.com/Darkrapht/MogiWar-Live/releases/latest), not "Source code".
+1. Download the `MKScore` zip from the [latest release](https://github.com/Darkrapht/MogiWar-Live/releases/latest), not "Source code".
 2. Extract the whole folder, for example to your Desktop.
-3. Run `MogiWar Live.exe` and follow the guided setup.
+3. Run `MKScore.exe` and follow the guided setup.
 
 Windows may show "Windows protected your PC" the first time. Click "More info", then "Run anyway".
 
